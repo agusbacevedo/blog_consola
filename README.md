@@ -26,3 +26,5 @@ python main.py
 3. Filtrar por tag, sin distinguir mayúsculas.
 4. Validar todos los posts y mostrar el resultado de cada uno.
 5. Salir del programa.
+
+El cuarto post no tiene contenido a propósito, para probar la validación.
